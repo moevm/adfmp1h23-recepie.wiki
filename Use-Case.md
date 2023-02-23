@@ -1,4 +1,6 @@
-![Frame 50 (2)](https://user-images.githubusercontent.com/54903840/219958883-61a066ee-34eb-4a12-9ce3-13f574b959d8.png)
+
+![Frame 50 (3)](https://user-images.githubusercontent.com/54903840/220887996-80355210-3ada-4dfa-ab3b-efb54918ed74.png)
+
 
 ### Поиск рецепта по названию
 <ins>Предусловие:</ins> Пользователь находится в каталоге рецептов (1).<br>
